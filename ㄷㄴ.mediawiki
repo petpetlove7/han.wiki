@@ -1,0 +1,7 @@
+{| 클래스="위키테이블"
+| 오렌지 || 사과 || style="text-align:left;" | 12,333.00
+|-
+| 빵 || 파이 || style="text-align:left;" | 500.00
+|-
+| 버터 || 아이스크림 || style="text-align:right;" | 2.00
+|}
