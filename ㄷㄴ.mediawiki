@@ -116,8 +116,8 @@
 |사용자정보관리
 |SSM_1.1.1_01
 |사용자 정보관리
-!rowspan="5"|BE_MDLMgt
-!rowspan="5"|사용자 정보 관리
+!rowspan="6"|BE_MDLMgt
+!rowspan="6"|사용자 정보 관리
 |TSSM101
 |사용자정보관리
 |-
@@ -153,13 +153,15 @@
 |사용자생성신청
 |SSM_1.1.1_07
 |체계 사용자 신청서 작성
+|
+|
 |-
 |UCSM102
 |권한관리
 |SSM_1.2.1_01
 |권한 관리
-!rowspan="5"|BE_AuthrtyMgt
-!rowspan="5"|권한관리
+!rowspan="3"|BE_AuthrtyMgt
+!rowspan="3"|권한관리
 |TSSM104
 |권한관리
 |-
@@ -181,6 +183,8 @@
 |메뉴정보관리
 |SSM_1.2.2_01
 |메뉴 관리
+!rowspan="4"|BE_AuthrtyMgt
+!rowspan="4"|권한관리
 |TSSM106
 |메뉴정보관리-화면관리
 |-
